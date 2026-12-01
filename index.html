@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Little Date 💗</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Moving flower and heart background -->
+  <div class="moving-bg" aria-hidden="true">
+    <span>🌸</span><span>♡</span><span>🌷</span><span>♥</span>
+    <span>✿</span><span>💗</span><span>🌼</span><span>♡</span>
+    <span>🌺</span><span>♥</span><span>🌸</span><span>💞</span>
+    <span>🌷</span><span>♡</span><span>🌼</span><span>♥</span>
+    <span>✿</span><span>🌸</span><span>💗</span><span>🌺</span>
+  </div>
+
+  <main class="container">
+
+    <header>♥ JUST YOU & ME ♥</header>
+
+    <div class="card">
+
+      <div class="progress">
+        <div id="progressBar"></div>
+      </div>
+
+      <!-- STEP 1: INVITATION -->
+      <section class="step active" id="step1">
+
+        <div class="flower-art">
+          <div class="flower">
+            <i></i><i></i><i></i>
+            <i></i><i></i><i></i>
+            <b></b>
+          </div>
+          <div class="big-heart">♥</div>
+          <div class="flower flower-small">
+            <i></i><i></i><i></i>
+            <i></i><i></i><i></i>
+            <b></b>
+          </div>
+        </div>
+
+        <p class="eyebrow">I HAVE A LITTLE QUESTION...</p>
+
+        <h1>Would you go on<br><em>a date with me?</em></h1>
+
+        <p class="subtitle">
+          Just you, me, and a little time together. 💕
+        </p>
+
+        <div class="buttons">
+          <button class="btn yes-btn" id="yesBtn">
+            YES! 💗
+          </button>
+
+          <button class="btn no-btn" id="noBtn">
+            NO
+          </button>
+        </div>
+
+        <p class="message" id="noMessage">
+          Choose wisely... 🥺
+        </p>
+
+      </section>
+
+      <!-- STEP 2: GO OUT OR STAY HOME -->
+      <section class="step" id="step2">
+
+        <div class="emoji">💕</div>
+
+        <p class="eyebrow">LET'S PLAN OUR DATE</p>
+
+        <h1>What's our<br><em>date vibe?</em></h1>
+
+        <p class="subtitle">
+          Whatever we choose, as long as I'm with you. 💗
+        </p>
+
+        <div class="vibe-options">
+
+          <button class="option-card" id="goOutBtn">
+            <span>🌷</span>
+            <strong>Go Out</strong>
+            <small>Let's explore and make memories!</small>
+          </button>
+
+          <button class="option-card" id="stayHomeBtn">
+            <span>🧸</span>
+            <strong>Stay Home</strong>
+            <small>Cozy moments just for us.</small>
+          </button>
+
+        </div>
+
+        <button class="back-btn" data-back="1">← Back</button>
+
+      </section>
+
+      <!-- STEP 3: DESTINATION OR HOME ACTIVITY -->
+      <section class="step" id="step3">
+
+        <div class="emoji" id="choiceEmoji">🌸</div>
+
+        <p class="eyebrow">PICK YOUR FAVORITE</p>
+
+        <h1 id="choiceTitle">Where should<br><em>we go?</em></h1>
+
+        <p class="subtitle" id="choiceSubtitle">
+          Choose somewhere special for us.
+        </p>
+
+        <div class="option-list" id="optionList"></div>
+
+        <label class="field-label" for="customChoice">
+          Or enter your own idea:
+        </label>
+
+        <input
+          type="text"
+          id="customChoice"
+          class="text-input"
+          placeholder="Tell me what you want..."
+          maxlength="100"
+        >
+
+        <div class="navigation">
+          <button class="back-btn" data-back="2">← Back</button>
+          <button class="btn yes-btn" id="choiceNext" disabled>
+            Next →
+          </button>
+        </div>
+
+      </section>
+
+      <!-- STEP 4: DATE AND TIME -->
+      <section class="step" id="step4">
+
+        <div class="emoji">📅</div>
+
+        <p class="eyebrow">SAVE OUR SPECIAL DAY</p>
+
+        <h1>When are you<br><em>available, love?</em></h1>
+
+        <p class="subtitle">
+          Let's find the perfect time for us.
+        </p>
+
+        <div class="form-fields">
+
+          <label class="field-label" for="dateInput">
+            Choose our date:
+          </label>
+
+          <input type="date" id="dateInput" class="text-input">
+
+          <label class="field-label" for="timeInput">
+            Choose our time:
+          </label>
+
+          <input type="time" id="timeInput" class="text-input">
+
+        </div>
+
+        <div class="navigation">
+          <button class="back-btn" data-back="3">← Back</button>
+
+          <button class="btn yes-btn" id="finishBtn" disabled>
+            Confirm Date 💗
+          </button>
+        </div>
+
+      </section>
+
+      <!-- STEP 5: CONFIRMATION -->
+      <section class="step" id="step5">
+
+        <div class="celebration">💐</div>
+
+        <p class="eyebrow">IT'S A DATE!</p>
+
+        <h1>Yay! I can't wait<br><em>to see you! ♡</em></h1>
+
+        <p class="subtitle">
+          Here's our little plan, sweetheart.
+        </p>
+
+        <div class="summary">
+
+          <div>
+            <span>💕</span>
+            <p>
+              <small>DATE TYPE</small>
+              <strong id="summaryType"></strong>
+            </p>
+          </div>
+
+          <div>
+            <span>📍</span>
+            <p>
+              <small>OUR PLAN</small>
+              <strong id="summaryChoice"></strong>
+            </p>
+          </div>
+
+          <div>
+            <span>📅</span>
+            <p>
+              <small>DATE</small>
+              <strong id="summaryDate"></strong>
+            </p>
+          </div>
+
+          <div>
+            <span>⏰</span>
+            <p>
+              <small>TIME</small>
+              <strong id="summaryTime"></strong>
+            </p>
+          </div>
+
+        </div>
+
+        <p class="love-note">
+          Thank you for making me happy. I love you! 💗
+        </p>
+
+        <button class="btn yes-btn" id="restartBtn">
+          Make Another Date ♡
+        </button>
+
+      </section>
+
+    </div>
+
+    <footer>MADE WITH ALL MY LOVE ♥</footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
